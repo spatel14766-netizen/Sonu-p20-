@@ -1,0 +1,73 @@
+# This is a basic workflow to help you get started with Actions
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SONU P20 PANEL</title>
+<style>
+body {
+  background:#090910;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:20px;
+}
+h1 {color:#ff3030;}
+.panel {
+  background:#191923;
+  padding:20px;
+  border-radius:15px;
+  margin:15px 0;
+  border:1px solid #ff3030;
+}
+button {
+  background:#ff3030;
+  color:white;
+  border:0;
+  padding:14px;
+  border-radius:10px;
+  width:100%;
+  font-weight:bold;
+  margin-top:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>SONU P20</h1>
+<p>FREE FIRE GAMING PANEL</p>
+
+<div class="panel">
+<h3>🎯 AIM TRAINER</h3>
+<button onclick="alert('Aim training started!')">
+START TRAINING
+</button>
+</div>
+
+<div class="panel">
+<h3>🔥 HEADSHOT PRACTICE</h3>
+<button onclick="alert('Headshot practice ready!')">
+PRACTICE
+</button>
+</div>
+
+<div class="panel">
+<h3>⚙️ SENSITIVITY GUIDE</h3>
+<p>General: 95</p>
+<p>Red Dot: 90</p>
+<p>2X Scope: 85</p>
+<p>4X Scope: 80</p>
+<p>Sniper: 50</p>
+</div>
+
+<div class="panel">
+<h3>📱 DPI GUIDE</h3>
+<p>Practice your device settings</p>
+</div>
+
+<p>POWERED BY SONU PATEL</p>
+
+</body>
+</html>
